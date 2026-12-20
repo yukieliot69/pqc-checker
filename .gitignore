@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build / packaging artifacts
+*.zip
+
+# Editors / IDEs
+.vscode/
+.idea/

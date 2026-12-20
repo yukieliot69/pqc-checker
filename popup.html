@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post Quantum Cryptography PQC Checker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Post Quantum Cryptography<br/><span>PQC Checker</span></h1>
+      <button id="scan-btn">Scan Page</button>
+    </header>
+
+    <div class="settings">
+      <label class="switch">
+        <input type="checkbox" id="auto-toggle" />
+        <span class="track"></span>
+        <span class="switch-text">Auto mode<small>Check every site you open</small></span>
+      </label>
+      <label class="switch">
+        <input type="checkbox" id="notify-toggle" />
+        <span class="track"></span>
+        <span class="switch-text">Alert<small>Notify when a site is not post-quantum</small></span>
+      </label>
+    </div>
+
+    <div id="status-banner" class="banner neutral" aria-live="polite">
+      <strong>Ready</strong>
+      <span>Click Scan Page to inspect the page's TLS key exchange. The page will be reloaded.</span>
+    </div>
+
+    <div id="details" class="details hidden">
+      <div class="row">
+        <span class="label">Protocol</span>
+        <span id="protocol" class="value">—</span>
+      </div>
+      <div class="row">
+        <span class="label">Key Exchange Group</span>
+        <span id="kex-group" class="value">—</span>
+      </div>
+      <div class="row">
+        <span class="label">Key Exchange</span>
+        <span id="kex" class="value">—</span>
+      </div>
+      <div class="row">
+        <span class="label">Cipher</span>
+        <span id="cipher" class="value">—</span>
+      </div>
+    </div>
+
+    <div id="subresources-section" class="subresources hidden">
+      <h2>Origins (<span id="sub-count">0</span>)</h2>
+      <ul id="sub-list"></ul>
+    </div>
+
+    <footer id="scan-meta" class="meta hidden"></footer>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

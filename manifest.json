@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Post Quantum Cryptography PQC Checker",
+  "short_name": "PQC Checker",
+  "version": "1.0.1",
+  "minimum_chrome_version": "116",
+  "description": "Inspects whether the current page uses Post-Quantum Cryptography (ML-KEM) in its TLS handshake.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "debugger",
+    "storage"
+  ],
+  "optional_permissions": [
+    "webNavigation",
+    "notifications"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Post Quantum Cryptography PQC Checker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
