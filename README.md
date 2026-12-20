@@ -6,6 +6,16 @@
 - 🟠 **!** — classical TLS only (e.g. `X25519`, P-256, P-384)
 - ⚪ **?** — status unknown (resumed session, or a page Chrome won't let us inspect)
 
+## Screenshots
+
+**Post-quantum secured** — negotiated `X25519MLKEM768`:
+
+![Post-quantum secured](screenshot/post-quantum-secure.jpg)
+
+**Classical TLS only** — negotiated `X25519`, no PQC:
+
+![Classical TLS only](screenshot/classical-tls-only.jpg)
+
 ## Why it matters
 
 A connection is only post-quantum when **both** the browser and the server agree on a quantum-resistant key exchange. Browsers have offered ML-KEM by default since Chrome 131 (Firefox 132, Safari 26), but a site is only protected if its *server* also negotiates it.
@@ -34,7 +44,7 @@ Group detection in `shared.js`:
 
 ### Chrome Web Store
 
-<!-- Add your store link here -->
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/post-quantum-cryptography/oignlnnkepbkpfeoajoodmjadeifphop)
 
 ### From source (developer mode)
 
